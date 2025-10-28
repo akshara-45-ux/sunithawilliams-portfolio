@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+   font-family: "PT Serif", serif; 
+}
+header{
+justify-content: right;
+    background-color:rgb(231, 229, 226);
+    height:60px;
+    width: 100%;
+    position: sticky;
+    top:0;
+}
+header ul{
+
+    display: flex;
+    text-decoration: none;
+justify-content:space-around;
+
+}
+header ul a{
+    font-style: italic;
+    text-align: center;
+   text-decoration: none;
+   color:black ;
+   font-size:large;
+   margin-top:10px ;
+}
+.main{
+    background-image:url('./wood-1759566_1280.jpg') ;
+    width: 100%;
+    height:800px;
+    background-size:cover ;
+    /* display: flex; */
+    justify-content: space-around;
+        position: relative;
+
+}
+.detail
+{
+position: relative;
+color: white;
+    margin-top:0;
+    margin-left:10%;
+    padding-top:180px;
+    font-style: italic;
+    font-size: medium;
+
+}
+.Image img{
+    position: absolute;
+    width:300px;
+    height:400px;
+    margin-top:-140px;
+    left: 70%;
+transform: translate(-60%);
+    transition:left 5s ease;
+    
+
+
+}
+.image:hover.prsn
+{
+    left:60%
+}
+
+
+.bio p {
+    
+    color:black;
+    text-align: center;
+    
+
+}
+.bio h2{
+    text-align: center;
+}
+.achie h2{
+    text-align: center;
+}
+.car h2{
+    text-align: center;
+}
+
+.row
+{
+    background-image: url(./wood-1759566_1280.jpg);
+    display: flex;
+    justify-content: space-between;
+    padding:10px;
+}
+.col
+{ 
+    color: white;
+    
+    width:350px;
+    height: 470 px;
+    margin:10px;
+    border: 4px ridge rgb(9, 18, 19);
+    padding:10px;
+    background:linear-gradient(to top,);
+    background-size:100% 200%;
+    transition: all 1.2s;
+}
+.col h3{
+    color: rgb(150, 150, 6);
+}
+.col:hover{
+    background-position: left bottom;
+    box-shadow: 1px 2px 3px 4px rgb(6, 35, 88);
+}
+.col1
+{ 
+    color: white;
+    font-style: italic;
+    width:350px;
+    height: 470 px;
+    margin:10px;
+    border: 4px ridge rgb(9, 18, 19);
+    padding:10px;
+    background:linear-gradient(to top,);
+    background-size:100% 200%;
+    transition: all 1.2s;
+}
+
+.car dl{
+    font-weight: 100;
+
+}
+dt{
+    
+    font-size: medium;
+}
+
+
+
+
+
+.footer{
+    background-color: rgb(238, 231, 231);
+    text-align: center;
+    padding:15px;
+    font-size: 14px;
+    color: #070707;
+    border-top:1px solid #ddd;
+}
